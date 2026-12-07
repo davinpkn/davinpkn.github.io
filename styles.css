@@ -116,20 +116,6 @@ a { color: inherit; text-decoration: none; }
   text-transform: uppercase;
 }
 .brand { letter-spacing: 0.16em; }
-.status {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--muted);
-}
-.dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  flex: none;
-}
-
 /* hero */
 .hero {
   position: relative;
